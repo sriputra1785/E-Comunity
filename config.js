@@ -1,3 +1,5 @@
-// วาง URL ของ Google Apps Script Web App ที่ลงท้ายด้วย /exec ระหว่างเครื่องหมายอัญประกาศ
-// ตัวอย่าง: const API_URL = "https://script.google.com/macros/s/xxxxxxxx/exec";
-const API_URL = "วาง_URL_GOOGLE_APPS_SCRIPT_WEB_APP_ที่นี่";
+// 1) Supabase Dashboard > Project Settings > API
+// 2) คัดลอก Project URL และ anon/public key มาใส่ด้านล่าง
+// ห้ามใส่ service_role key ในเว็บไซต์เด็ดขาด
+window.SUPABASE_URL = "ใส่_SUPABASE_PROJECT_URL";
+window.SUPABASE_ANON_KEY = "ใส่_SUPABASE_ANON_PUBLIC_KEY";

@@ -6,23 +6,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <script src="https://unpkg.com/lucide@latest"></script><script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="hero">
-  <div class="top">
-    <div class="brand"><div class="logo"><i data-lucide="graduation-cap"></i></div>
-      <div><h1>ระบบสารสนเทศสำหรับศูนย์ตาดีกา</h1><p>TADEKA INFORMATION SYSTEM</p></div>
-    </div>
-    <button class="admin-btn" onclick="openAdmin()"><i data-lucide="shield-check"></i> ผู้ดูแลระบบ</button>
-  </div>
-  <div class="intro"><h2>ศูนย์รวมระบบงานและบริการสารสนเทศ</h2><p>เลือกเมนูที่ต้องการเพื่อเข้าสู่ระบบงานต่าง ๆ ได้อย่างสะดวก</p></div>
+ <div class="top">
+  <div class="brand"><div class="logo"><i data-lucide="graduation-cap"></i></div><div><h1>ระบบสารสนเทศสำหรับศูนย์ตาดีกา</h1><p>TADEKA INFORMATION SYSTEM</p></div></div>
+  <button class="admin-btn" id="adminBtn"><i data-lucide="shield-check"></i><span id="adminLabel">ผู้ดูแลระบบ</span></button>
+ </div>
+ <div class="intro"><h2>ศูนย์รวมระบบงานและบริการสารสนเทศ</h2><p>เลือกเมนูที่ต้องการเพื่อเข้าสู่ระบบงานต่าง ๆ ได้อย่างสะดวก</p></div>
 </header>
 <main>
-  <div class="toolbar"><h2>เมนูระบบสารสนเทศ <span id="menuCount"></span></h2>
-    <label class="search"><i data-lucide="search"></i><input id="searchInput" placeholder="ค้นหาเมนู..." oninput="renderMenus()"></label>
-  </div>
-  <div id="menuArea"><div class="empty">กำลังโหลดข้อมูลเมนู...</div></div>
+ <div class="toolbar"><h2>เมนูระบบสารสนเทศ <span id="menuCount"></span></h2><label class="search"><i data-lucide="search"></i><input id="searchInput" placeholder="ค้นหาเมนู..."></label></div>
+ <div id="menuArea"><div class="empty">กำลังโหลดข้อมูลเมนู...</div></div>
 </main>
 <footer>TADEKA INFORMATION SYSTEM · © 2027</footer>
 <script src="config.js"></script><script src="app.js"></script>
